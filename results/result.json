@@ -1,0 +1,16 @@
+{
+ "name": "cls_mobilenetv3",
+ "group": "CLS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "top1",
+ "value": 0.9357,
+ "chance": 0.0278,
+ "first10_loss": 1.36102,
+ "last10_loss": 0.04914,
+ "gpu_h": 0.005,
+ "gpu": "1",
+ "date": "2026-12-14 10:19",
+ "notes": "ImageNet-pretrained, fine-tuned 5 epochs at 112 px (adapted)"
+}
